@@ -73,3 +73,5 @@
 
 ![image](https://github.com/user-attachments/assets/38880ce1-59b1-4335-b00a-77857fb5a47f)
 
+3. If you're adding a new file (instead of editing an existing one), you must create an entry for the file in [voyant-js.txt](https://github.com/voyanttools/Voyant/blob/master/src/main/resources/org/voyanttools/voyant/voyant-js.txt). Otherwise `JSCacher` will not be aware of it.
+
